@@ -1,0 +1,43 @@
+<->[NORMAL]#00000001#Thu Oct 30 21:56:05 2025#Geeks3D FurMark 1.39.1.0 is starting up...
+<->[NORMAL]#00000002#Thu Oct 30 21:56:05 2025#New FurMark 2 with OpenGL and Vulkan support: https://geeks3d.com/furmark/v2/
+<->[NORMAL]#00000003#Thu Oct 30 21:56:05 2025#Discord server: https://geeks3d.com/discord/
+<->[NORMAL]#00000004#Thu Oct 30 21:56:05 2025#FurMark folder: I:\图吧工具箱202507\tools\烤鸡工具\FurMark\
+<->[NORMAL]#00000005#Thu Oct 30 21:56:05 2025#Log file: I:\图吧工具箱202507\tools\烤鸡工具\FurMark\furmark_0001.txt
+<->[NORMAL]#00000006#Thu Oct 30 21:56:06 2025#CPU/System info:
+<->[NORMAL]#00000007#Thu Oct 30 21:56:06 2025#- CPU: 13th Gen Intel(R) Core(TM) i7-13700KF
+<->[NORMAL]#00000008#Thu Oct 30 21:56:07 2025#- CPU speed: 3417 MHz
+<->[NORMAL]#00000009#Thu Oct 30 21:56:07 2025#- System memory: 65321 MB
+<->[NORMAL]#00000010#Thu Oct 30 21:56:07 2025#- OS: Windows 11 64-bit build 22000
+<->[NORMAL]#00000011#Thu Oct 30 21:56:07 2025#Detecting GPUs...
+<->[NORMAL]#00000012#Thu Oct 30 21:56:07 2025#Found 2 GPUs.
+<->[NORMAL]#00000013#Thu Oct 30 21:56:07 2025#- GPU 1:  AMD Radeon RX 6700 XT
+<->[NORMAL]#00000014#Thu Oct 30 21:56:07 2025#  - Cores: 2560
+<->[NORMAL]#00000015#Thu Oct 30 21:56:07 2025#  - Memory size: 12272MB
+<->[NORMAL]#00000016#Thu Oct 30 21:56:07 2025#  - Memory type: GDDR6
+<->[NORMAL]#00000017#Thu Oct 30 21:56:07 2025#  - TDP: 230W
+<->[NORMAL]#00000018#Thu Oct 30 21:56:07 2025#  - Bus ID: 3
+<->[NORMAL]#00000019#Thu Oct 30 21:56:07 2025#  - Bios: 020.002.000.019/115-D512BS0-100 (2021/02/03 01:22)
+<->[NORMAL]#00000020#Thu Oct 30 21:56:07 2025#  - Graphics driver: 32.0.21033.2001
+<->[NORMAL]#00000021#Thu Oct 30 21:56:07 2025#  - AMD Radeon: PMLog monitoring started OK.
+<->[NORMAL]#00000022#Thu Oct 30 21:56:07 2025#  - GPU temperature: 49.0癈
+<->[NORMAL]#00000023#Thu Oct 30 21:56:07 2025#WARNING: true GPU core and memory clocks for GPU 1 are not available on this platform. Only Pstate clocks will be displayed.
+<->[NORMAL]#00000024#Thu Oct 30 21:56:07 2025#  - Fan speed: 40%
+<->[NORMAL]#00000025#Thu Oct 30 21:56:07 2025#  - Fan speed: 1321 RPM
+<->[NORMAL]#00000026#Thu Oct 30 21:56:07 2025#- GPU 2:  OrayIddDriver Device
+<->[NORMAL]#00000027#Thu Oct 30 21:56:07 2025#  - Cores: 0
+<->[NORMAL]#00000028#Thu Oct 30 21:56:07 2025#  - Memory size: 0MB
+<->[NORMAL]#00000029#Thu Oct 30 21:56:07 2025#  - Memory type: 
+<->[NORMAL]#00000030#Thu Oct 30 21:56:07 2025#  - TDP: 0W
+<->[NORMAL]#00000031#Thu Oct 30 21:56:07 2025#  - Bus ID: -1
+<->[NORMAL]#00000032#Thu Oct 30 21:56:07 2025#  - Bios: 
+<->[NORMAL]#00000033#Thu Oct 30 21:56:07 2025#  - Graphics driver: 17.50.19.949
+<->[NORMAL]#00000034#Thu Oct 30 21:56:07 2025#GPU monitoring thread started up ok.
+<->[NORMAL]#00000035#Thu Oct 30 21:56:07 2025#oZone3D Engine is starting up - kernel build: [v3.4.3 - Jan 16 2023 @ 20:43:01] - codename: Kantalium
+<->[NORMAL]#00000036#Thu Oct 30 21:56:07 2025#oZone3D initialization in progress...
+<->[NORMAL]#00000037#Thu Oct 30 21:56:07 2025#oZone3D - OpenGL renderer creation ok.
+<->[NORMAL]#00000038#Thu Oct 30 21:56:07 2025#o3RendererOpenGL INFO: OpenGL version: 4.6.0 Compatibility Profile Context 25.10.2.250923
+<->[NORMAL]#00000039#Thu Oct 30 21:56:07 2025#o3RendererOpenGL INFO: OpenGL Shading Language (GLSL) version: 4.60
+<->[NORMAL]#00000040#Thu Oct 30 21:56:07 2025#oZone3D initialization ok.
+<->[NORMAL]#00000041#Thu Oct 30 21:56:07 2025#Render thread - affinity mask set to<->[NORMAL]#00000042#Thu Oct 30 22:00:06 2025#oZone3D shutdown ok.
+<->[NORMAL]#00000043#Thu Oct 30 22:00:06 2025#Geeks3D FurMark shutdown OK.
+K.
